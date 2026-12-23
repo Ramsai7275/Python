@@ -1,0 +1,1 @@
+print ('welcome to day one of my python journey')
