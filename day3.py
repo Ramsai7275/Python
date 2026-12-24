@@ -75,3 +75,4 @@ f=bool(age) # ===> bool(anything) ---> True ; bool(nothing) ---> False <===
 print(f)
 print(type(f))
 '''
+
