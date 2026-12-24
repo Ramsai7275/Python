@@ -49,7 +49,7 @@ a,b = b,a
 #a,b,c,d = 9,4,5,'true'
 #print(d)
 a,b,c,d = 9,4,5,true
-#print(d)
+print(d)
 
 #identifiers ---> names given to variables, functions,classes,modules...
 #they also  follow the rules of  variables...
